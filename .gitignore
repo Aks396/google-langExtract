@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.jsonl
+*.pdf
+extraction_results/
+visualization.html
+.vscode/
+.idea/
+.DS_Store

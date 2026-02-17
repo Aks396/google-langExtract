@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langextract
+google-generativeai
+python-multipart
+pymupdf
+python-dotenv
+pydantic
+pydantic-settings
